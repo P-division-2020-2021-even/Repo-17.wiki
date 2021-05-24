@@ -1,5 +1,5 @@
 # need statement:
-## A semiautomatic machine which should launch cars(toy material) when ever it is required and for personal purpose.
+## A semiautomatic machine which should launch cricket balls for practice session of players in the nets.
 
 # 1.information sources to be searched are:
 * YouTube Videos
