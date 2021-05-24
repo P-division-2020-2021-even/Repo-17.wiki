@@ -1,5 +1,5 @@
 # need statement: 
-A semiautomatic machine which should launch cars(toy material) when ever it is required and for personal purpose.
+## A semiautomatic machine which should launch cricket balls for practice session of players in the nets.
 # questions and answers:
 |sl.no|questions|answers|objective/constraint/function|
 |-----|---------|-------|-----------------------------|
@@ -16,21 +16,21 @@ A semiautomatic machine which should launch cars(toy material) when ever it is r
 |11|what should be the weight of device|less than 3kg|constraint|
 |12|how much time interval should be there for launching of each object|no time gap|function|
 |13|device should work based on electricity or battery|battery|function|
-|14|should the device indicate end of cars|no|function|
+|14|should the device indicate end of balls|no|function|
 |15|device should be fixed or portable|fixed|constraint|
 |16|should machine have adjustable button for controlling features|yes|constraint|
 |17|it should be automatic or manual operating|semi-automatic|objective|
 |18|object should be launched at required distance or at machine itself|machine itself|objective|
-|19|what should machine launch|car|function|
+|19|what should machine launch|cricket ball|function|
 |20|for what purpose machine is used|personal|constraint|
 
 # basic survey and requirements:
 
 |sl.no|observation|requirements|
 |-----|-----------|------------|
-|1|weight|easy to carry and transport|
+|1|weight|easy to carry and worthy|
 |2|cost|minimum budget of 4000rs|
-|3|number of cars to be launched|one at a time|
+|3|number of balls to be launched|one at a time|
 |4|materials used|it should be light weight,non toxic|
 
 # objectives list:
@@ -41,7 +41,7 @@ A semiautomatic machine which should launch cars(toy material) when ever it is r
 |2|machine should take input digitally|
 |3|machine should be user-friendly|
 |4|machine should be semi-automatic|
-|5|machine should be launched at required distance|
+|5|machine should be launched at machine itself|
 ## problem definition version 1.1:
 The device should be able to vary the velocity of launching object and should be able to take input digitally. The device should be user friendly and should be semi automatic.the object should be launched at machine itself and machine is durable.
 
@@ -67,6 +67,6 @@ the machine must be of 1.5x1.5x1.5 feet dimension,budget should be less than 400
 |2|features like speed are expected|
 |3|there should be no time gap for launching of each object|
 |4|device should work based on battery|
-|5|machine should launch car|
+|5|machine should launch cricket ball|
 ## problem definition version 1.3:
-The device should not be able to throw objects other than the car . The device should work on battery and there is no time interval between launching car and as we place the car it should be controlled manually and launch. The other function that is expected is a digital meter to check the speed of the car.
+The device should not be able to throw objects other than the ball . The device should work on battery and there is no time interval between launching ball and as we place the ball it should be controlled manually and launch. The other function that is expected is a digital meter to check the speed of the ball.
