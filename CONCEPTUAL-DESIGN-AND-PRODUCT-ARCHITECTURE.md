@@ -1,4 +1,4 @@
-![](C:\Users\LENOVO\Downloads)# ESTABLISHING OF FUNCTIONS
+# ESTABLISHING OF FUNCTIONS
 
 ## 1. INPUT:
 *  SIZE OF BALL
@@ -19,7 +19,7 @@
 
 # FUNCTION TREE
 
-
+![https://ibb.co/KwtWs3s]
 
 
 
