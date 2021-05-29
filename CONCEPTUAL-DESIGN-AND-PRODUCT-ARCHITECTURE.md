@@ -24,6 +24,8 @@
 # MORPHOLOGICAL CHART
 
 
+![](https://user-images.githubusercontent.com/83945477/120072633-78e64280-c0b2-11eb-88da-7b54fd70ce7d.jpeg)
+
 
 
 
