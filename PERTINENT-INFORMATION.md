@@ -39,6 +39,32 @@
 
 video link:   https://youtu.be/oZjx7F1doGs
 
+The majority of tennis ball launcher machines on the market operate using counter-rotating wheels. ... During this process the wheels squeeze the balls and put them under intense pressure, thus forcing them into a circular tube which leads to a small opening. This soft, rubbery circular area is called a detent.
+
+
+The main mechanism of the machine consists of two heavy wheels, between 30 and 50 cm in diameter, fitted with solid or pneumatic rubber tyres, each driven by its own electric motor. ... A chute delivers the ball between the wheels, protecting the coach's hands.
+
+
+
+ball machines offer good amount of battery life of as long as 6 to 8 hours on its high end ball machines. So that the machine don't get the chance to tired first than the player. The ease of battery function also depends on the battery charger provided with it.
+
+
+
+As only few components are rotating in the machine, there is no need of regular maintenance. Moreover, most of the components used have large working life span, which reduces the maintenance of the machine.
+
+
+# 6. COST ESTIMATION:
+
+|sl.no|components|cost|
+|-----|----------|----|
+|1|switch circuit |250rs|
+|2|sensor|500rs|
+|3|dc/servo/stepper motor|1000|
+|4|battery |500|
+|5| arduino|1000 |
+|6|basic components|1000|
+|||total cost=4250rs|
+
 
 
 
