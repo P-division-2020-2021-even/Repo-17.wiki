@@ -19,7 +19,6 @@
 
 # FUNCTION TREE
 
-![chart](https://ibb.co/KwtWs3s)
 
 
 
