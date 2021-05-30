@@ -21,6 +21,8 @@
 
 ![FUNCTION TREE](https://user-images.githubusercontent.com/83945477/120066904-6c53f100-c096-11eb-95e1-9108b3a8a768.jpg)
 
+
+
 # MORPHOLOGICAL CHART
 
 ![](https://user-images.githubusercontent.com/83945477/120072633-78e64280-c0b2-11eb-88da-7b54fd70ce7d.jpeg)
@@ -30,9 +32,14 @@
 # CONCEPT DESIGNS:
 
 ## VERSION 1.1
+
 ![WhatsApp Image 2021-05-30 at 6 50 40 PM](https://user-images.githubusercontent.com/83946076/120106139-8adee880-c179-11eb-8d6d-69f1053d5a86.jpeg)
 
 ## VERSION 1.2
+
+![](https://user-images.githubusercontent.com/83945477/120116433-c2638a00-c1a5-11eb-9915-f597620da1bf.jpeg)
+
+
 
 
 
