@@ -23,19 +23,13 @@
 
 # MORPHOLOGICAL CHART
 
-
 ![](https://user-images.githubusercontent.com/83945477/120072633-78e64280-c0b2-11eb-88da-7b54fd70ce7d.jpeg)
-
-
 ![](https://user-images.githubusercontent.com/83946076/120105953-b9a88f00-c178-11eb-9bf4-c916fd541212.jpg)
-
-
 
 
 ## Concept
 
 1.1
-
 ![WhatsApp Image 2021-05-30 at 6 50 40 PM](https://user-images.githubusercontent.com/83946076/120106139-8adee880-c179-11eb-8d6d-69f1053d5a86.jpeg)
 
 
