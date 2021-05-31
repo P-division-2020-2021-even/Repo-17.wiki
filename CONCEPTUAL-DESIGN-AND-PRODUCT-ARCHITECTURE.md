@@ -39,6 +39,10 @@
 
 ![](https://user-images.githubusercontent.com/83945477/120116433-c2638a00-c1a5-11eb-9915-f597620da1bf.jpeg)
 
+## VERSION 1.3
+
+![](https://user-images.githubusercontent.com/83945477/120151817-59fac400-c20a-11eb-82bd-dcccb5885e8e.jpeg)
+
 
 
 
