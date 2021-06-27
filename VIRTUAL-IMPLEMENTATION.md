@@ -10,9 +10,13 @@
 ![](https://user-images.githubusercontent.com/83941546/123552090-35a2f080-d792-11eb-8668-f0a48a9d496e.png)
 
 # CIRCUIT DIAGRAMS
-1. Storing Unit
+## 1. Storing Unit
+
 ![Servo motor](https://user-images.githubusercontent.com/83945828/123552617-93383c80-d794-11eb-9202-8efbdadf3022.png)
-2. Launching Unit
+
+## 2. Launching Unit
+
+![DC Motors](https://user-images.githubusercontent.com/83945828/123552715-f4601000-d794-11eb-9395-22eb179d467a.png)
 
 # BILL OF MATERIALS
 
