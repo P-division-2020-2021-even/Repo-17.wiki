@@ -31,12 +31,10 @@ https://www.tinkercad.com/things/acJbaZT5wtK-dc-motors/editel?sharecode=eKAfBWXZ
 |5|Resistors| | for connections| 4|
 |6|Bolts|steel | | 25|
 |7|Wheels| rubber&steel| 15cm| 2|
-|8|Base| wood|40cm*15cm*1cm|3 pieces|
-|9|Ac voltage regulator| |regulating speed| 1|
-|10|Infrared Sensor| | | |
-|11|Ultrasonic Sensor| | | |
-|12|Electrical wires| | | |
-|13|Tennis balls| | | |
-|14|Wire(steel\aluminium\iron) | | | |
-|15|Steel clip| | | |
-|16|Cardboard\Wood\aluminium)| | | |
+|8|frame/body| wood|40cm*15cm*1cm|3 pieces|
+|9|Potentiometer| |regulating speed| 1|
+|10|PIR Sensor| |to sense motion of ball| 2|
+|11|Electrical wires| | for connection|1m|
+|12|Tennis balls| | standard size| 5|
+|13|Wire(steel/aluminium/iron)|aluminium|for storing balls|1m|
+|14|Steel clip| steel|for pushing balls|1 |
