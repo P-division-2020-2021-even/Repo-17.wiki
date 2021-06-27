@@ -1,3 +1,14 @@
+# 3D MODEL
+![](https://user-images.githubusercontent.com/83941546/123551970-b9101200-d791-11eb-95c6-d1bb54657bf3.png)
+
+![](https://user-images.githubusercontent.com/83941546/123552033-f07ebe80-d791-11eb-9bec-d2d321715999.png)
+
+![](https://user-images.githubusercontent.com/83941546/123552085-2b80f200-d792-11eb-8614-74b7a4e998b2.png)
+
+![](https://user-images.githubusercontent.com/83941546/123552085-2b80f200-d792-11eb-8614-74b7a4e998b2.png)
+
+![](https://user-images.githubusercontent.com/83941546/123552090-35a2f080-d792-11eb-8668-f0a48a9d496e.png)
+
 # BILL OF MATERIALS
 
 |sl no|part|material with which part is made|specifications|quantity|
