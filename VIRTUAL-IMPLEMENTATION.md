@@ -24,17 +24,20 @@ https://www.tinkercad.com/things/acJbaZT5wtK-dc-motors/editel?sharecode=eKAfBWXZ
 
 |sl no|part|material with which part is made|specifications|quantity|
 |----|---|-----------|-----------|-----------|
-|1|Dc motor| | |2 |
-|2|Servo motor| | |1 |
-|3|Led bulb| |indication after ball has launched| 1|
+|1|Dc motor| --| |2 |
+|2|Servo motor|-- | |1 |
+|3|Led bulb|--|indication after ball has launched| 1|
 |4|Micro controller|Arduino Uno | |1| 
-|5|Resistors| | for connections| 4|
-|6|Bolts|steel | | 25|
+|5|Resistors|-- | for connections| 4|
+|6|Bolts|steel | --| 25|
 |7|Wheels| rubber&steel| 15cm| 2|
 |8|frame/body| wood|40cm*15cm*1cm|3 pieces|
-|9|Potentiometer| |regulating speed| 1|
-|10|PIR Sensor| |to sense motion of ball| 2|
-|11|Electrical wires| | for connection|1m|
-|12|Tennis balls| | standard size| 5|
+|9|Potentiometer| --|regulating speed| 1|
+|10|PIR Sensor| --|to sense motion of ball| 2|
+|11|Electrical wires|-- | for connection|1m|
+|12|Tennis balls|-- | standard size| 5|
 |13|Wire(steel/aluminium/iron)|aluminium|for storing balls|1m|
 |14|Steel clip| steel|for pushing balls|1 |
+
+
+# FLOW CHART
