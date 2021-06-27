@@ -11,6 +11,8 @@
 
 # CIRCUIT DIAGRAMS
 1. Storing Unit
+![Servo motor](https://user-images.githubusercontent.com/83945828/123552617-93383c80-d794-11eb-9202-8efbdadf3022.png)
+2. Launching Unit
 
 # BILL OF MATERIALS
 
