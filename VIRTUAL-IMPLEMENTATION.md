@@ -9,6 +9,9 @@
 
 ![](https://user-images.githubusercontent.com/83941546/123552090-35a2f080-d792-11eb-8668-f0a48a9d496e.png)
 
+# CIRCUIT DIAGRAMS
+1. Storing Unit
+
 # BILL OF MATERIALS
 
 |sl no|part|material with which part is made|specifications|quantity|
